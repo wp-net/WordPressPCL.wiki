@@ -1,5 +1,3 @@
-# Post methods
-
 ## ListPosts()
 
 
