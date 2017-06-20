@@ -2,8 +2,8 @@
 
 ## ListPosts()
 
-// returns the 10 latest posts
 
 ```csharp 
+// returns the 10 latest posts
 var posts = await client.ListPosts()
 ```
