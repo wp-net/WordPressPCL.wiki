@@ -31,4 +31,5 @@ client.HttpResponsePreProcessing = (responseString) =>
             return System.Text.RegularExpressions.Regex.Replace(clearedString, regex, "");
         };
 `
+
 Linked PR: #50
