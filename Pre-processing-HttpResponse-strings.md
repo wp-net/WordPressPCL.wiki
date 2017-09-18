@@ -6,18 +6,17 @@ Some times, you need to pre-processing the httpResponse message before Deseriali
 In order to do it, you can use the "HttpResponsePreProcessing" function available on the WordPressClient.
 This function take the httpResponse content string as parameter, and must return a string that will be Deserialize.
 
-`
+```
 // Add a HttpResponsePreProcessing function :
 client.HttpResponsePreProcessing = (response) =>
 {
     string updatedResponse = response;
 
-    // To something here on the updatedResponse
-
+    // Do something here on the updatedResponse
 
     return updatedResponse;
 };
-`
+```
 
 Example : When you deploy a WordPress website on Microsoft Azure, rest apis add a html code before every request (https://social.msdn.microsoft.com/Forums/azure/en-US/8faac1fa-3d47-4149-aec0-f0a9a09f9744/php-wordpress-rest-api-prepending-html-with-location-header?forum=windowsazurewebsitespreview).
 
