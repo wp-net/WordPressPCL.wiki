@@ -23,9 +23,9 @@ In order to correct this, you can add a HttpResponsePreProcessing function that 
 
 ```csharp
 client.HttpResponsePreProcessing = (responseString) =>
-        {
-            var clearedString = responseString.Replace("\n", "");
-            var regex = @"\<head(.+)body\>";
-            return System.Text.RegularExpressions.Regex.Replace(clearedString, regex, "");
-        };
+{
+    var clearedString = responseString.Replace("\n", "");
+    var regex = @"\<head(.+)body\>";
+    return System.Text.RegularExpressions.Regex.Replace(clearedString, regex, "");
+};
 ```
