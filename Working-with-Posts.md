@@ -4,14 +4,14 @@ Here is a list of methods and examples of working with Posts
 
 ```C#
 // returns all posts
-var posts = await client.Posts.GetAll()
+var posts = await client.Posts.GetAll();
 ```
 
 ## GetByID
 
 ```C#
 // returns post by ID
-var post = await client.Posts.GetByID(123)
+var post = await client.Posts.GetByID(123);
 ```
 
 ## Query
