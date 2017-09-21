@@ -3,8 +3,11 @@ Here is a list of methods and examples of working with Users
 ## GetAll()
 
 ```C#
-// returns all users
+// execute request users without credentials - returns only you
 var users = await client.Users.GetAll();
+
+// send credentials - list of all users
+var users = await client.Users.GetAll(useAuth:true);
 ```
 
 ## GetByID
