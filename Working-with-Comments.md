@@ -4,14 +4,14 @@ Here is a list of methods and examples of working with Comments
 
 ```C#
 // returns all comments
-var comments = await client.Comments.GetAll()
+var comments = await client.Comments.GetAll();
 ```
 
 ## GetByID
 
 ```C#
 // returns comment by ID
-var comment = await client.Comments.GetByID(123)
+var comment = await client.Comments.GetByID(123);
 ```
 
 ## GetCommentsForPost
