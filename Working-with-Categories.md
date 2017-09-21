@@ -28,7 +28,7 @@ var categories = await client.Categories.Query(queryBuilder);
 ## Create new Category
 
 ```C#
-// returns created page
+// returns created category
 var category = new Category()
 {
     Name = "Title 1",
