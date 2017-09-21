@@ -4,14 +4,14 @@ Here is a list of methods and examples of working with Pages
 
 ```C#
 // returns all pages
-var pages= await client.Pages.GetAll()
+var pages = await client.Pages.GetAll();
 ```
 
 ## GetByID
 
 ```C#
 // returns page by ID
-var page = await client.Pages.GetByID(123)
+var page = await client.Pages.GetByID(123);
 ```
 
 ## Query
