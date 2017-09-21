@@ -4,14 +4,14 @@ Here is a list of methods and examples of working with Users
 
 ```C#
 // returns all users
-var users = await client.Users.GetAll()
+var users = await client.Users.GetAll();
 ```
 
 ## GetByID
 
 ```C#
 // returns user by ID
-var user = await client.Users.GetByID(123)
+var user = await client.Users.GetByID(123);
 ```
 
 ## GetCurrentUser
