@@ -4,14 +4,14 @@ Here is a list of methods and examples of working with PostStatuses
 
 ```C#
 // returns all poststatuses
-var poststatuses = await client.PostStatuses.GetAll()
+var poststatuses = await client.PostStatuses.GetAll();
 ```
 
 ## GetByID
 
 ```C#
 // returns poststatus by ID
-var poststatus = await client.PostStatuses.GetByID(123)
+var poststatus = await client.PostStatuses.GetByID(123);
 ```
 
 ## Query
