@@ -4,14 +4,14 @@ Here is a list of methods and examples of working with Tags
 
 ```C#
 // returns all tags
-var tags = await client.Tags.GetAll()
+var tags = await client.Tags.GetAll();
 ```
 
 ## GetByID
 
 ```C#
 // returns tag by ID
-var tag = await client.Tags.GetByID(123)
+var tag = await client.Tags.GetByID(123);
 ```
 
 ## Query
