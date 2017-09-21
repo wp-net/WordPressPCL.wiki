@@ -29,6 +29,7 @@ var media = await client.Pages.Query(queryBuilder);
 
 ```C#
 // returns created media
+// for create media item you must read them to Stream. Media items can be audio, video, image, pdf ot any othe type supported by wordpress
 Stream s = File.OpenRead("pathToMedia/media.jpg");
 if (await client.IsValidJWToken())
 {
