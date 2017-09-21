@@ -4,14 +4,14 @@ Here is a list of methods and examples of working with Categories
 
 ```C#
 // returns all categories
-var categories = await client.Categories.GetAll()
+var categories = await client.Categories.GetAll();
 ```
 
 ## GetByID
 
 ```C#
 // returns category by ID
-var category = await client.Categories.GetByID(123)
+var category = await client.Categories.GetByID(123);
 ```
 
 ## Query
