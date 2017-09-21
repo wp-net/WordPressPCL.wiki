@@ -4,14 +4,14 @@ Here is a list of methods and examples of working with PostTypes
 
 ```C#
 // returns all posttypes
-var posttypes = await client.PostTypes.GetAll()
+var posttypes = await client.PostTypes.GetAll();
 ```
 
 ## GetByID
 
 ```C#
 // returns posttype by ID
-var posttype = await client.PostTypes.GetByID(123)
+var posttype = await client.PostTypes.GetByID(123);
 ```
 
 ## Query
