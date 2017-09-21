@@ -4,14 +4,14 @@ Here is a list of methods and examples of working with Taxonomies
 
 ```C#
 // returns all taxonomies
-var taxonomies = await client.Taxonomies.GetAll()
+var taxonomies = await client.Taxonomies.GetAll();
 ```
 
 ## GetByID
 
 ```C#
 // returns taxonomy by ID
-var taxonomy = await client.Taxonomies.GetByID(123)
+var taxonomy = await client.Taxonomies.GetByID(123);
 ```
 
 ## Query
