@@ -1,2 +1,3 @@
 ## WordPressClient returns `null`
 * Check your WordPress URL. It should look like this: `https://wordpress-site.com/wp-json/`
+* Check your request. If you're making a post query that requires the edit context, or for whatever reason requires auth headers, you need to tell the query method to include the auth headers using an additional parameter, as it will *not* by default. Ex: `_client.Posts.Query(query, true);`
