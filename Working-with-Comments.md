@@ -32,13 +32,13 @@ queryBuilder.Before = DateTime.Now;
 var comments = await client.Comments.Query(queryBuilder);
 ```
 
-## Get Threaded comments
+## Get threaded comments
 If your blog supports threaded comments (comments with direct answers) you can order and get the right depth for them with this handy extension method:
 
 ```c#
 var comments = await client.Comments.GetCommentsForPost(123)
 var commentsThreaded = comments.ToThreaded();
-``
+```
 
 ## Create new Comment
 
