@@ -6,7 +6,7 @@ WordPressPCL requires:
 * JWT Auth plugin (for requests requiring authentication) https://wordpress.org/plugins/jwt-authentication-for-wp-rest-api/
 
 # Supported platforms
-WordPressPCL is built on top of the new .NET Standard targeting netstandard version 1.1 - therefore it should work on the following plaforms:
+WordPressPCL is built on top of the new .NET Standard targeting netstandard 1.1 and 2.0 versions - therefore it should work on the following plaforms:
 
 * .NET Framework 4.5 and newer
 * .NET Core
