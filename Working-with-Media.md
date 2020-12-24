@@ -55,10 +55,11 @@ if (await client.IsValidJWToken())
 ```C#
 // returns updated media
 var media= client.Media.GetByID(123);
-page.Content.Raw = "New Content";
+media.Title.Raw = "New Title";
+
 if (await client.IsValidJWToken())
 {
-    var updatedPage = await client.Media.Update(page);
+    var updatedMedia = await client.Media.Update(media);
 }
 ```
 
