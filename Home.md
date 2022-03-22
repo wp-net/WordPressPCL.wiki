@@ -3,7 +3,14 @@ Welcome to the WordPressPCL wiki!
 # Requirements
 WordPressPCL requires:
 * Wordpress 4.7+ https://wordpress.org/
-* JWT Auth plugin (for requests requiring authentication) https://wordpress.org/plugins/jwt-authentication-for-wp-rest-api/
+
+To access protected routes, there are two authentication options:
+* Authentication using JSON Web Tokens (JWT) (plugin required)
+* Basic Authentication using Application Passwords
+
+Supported JWT Plugins:
+* JWT Auth plugin by Enrique Chavez (for requests requiring authentication) https://wordpress.org/plugins/jwt-authentication-for-wp-rest-api/
+* JWT Auth plugin by Useful Team https://wordpress.org/plugins/jwt-auth/
 
 # Supported platforms
 WordPressPCL is built on top of the new .NET Standard targeting netstandard 1.1 and 2.0 versions - therefore it should work on the following plaforms:
@@ -34,7 +41,9 @@ using WordPressPCL;
 var client = new WordPressClient("http://demo.wp-api.org/wp-json/");
 
 //Auth
-await client.RequestJWToken("username","password");
+client.Auth.UseBearerAuth(JWTPlugin.JWTAuthByEnriqueChavez);
+await client.Auth.RequestJWTokenAsync("username", "password");
+var isValidToken = await client.IsValidJWTokenAsync();
 
 // Get All Posts
 var posts = await client.Posts.GetAll();
